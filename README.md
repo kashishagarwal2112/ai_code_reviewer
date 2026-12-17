@@ -1,3 +1,3 @@
 # ai_code_reviewer
 
-# test 1: PR 1
+Run the local reviewer from the project folder after staging the files you want to review.
